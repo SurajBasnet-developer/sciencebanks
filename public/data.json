@@ -1,0 +1,283 @@
+{
+    "set1": [
+        {
+            "id": 1,
+            "q": "What is photosynthesis?",
+            "a": "Photosynthesis is the process by which plants use sunlight, water, and carbon dioxide to produce oxygen and energy in the form of glucose."
+        },
+        {
+            "id": 2,
+            "q": "Define mitochondria.",
+            "a": "Mitochondria is the powerhouse of the cell, responsible for producing energy (ATP) through cellular respiration."
+        },
+        {
+            "id": 3,
+            "q": "What is the chemical formula for water?",
+            "a": "The chemical formula for water is H₂O, consisting of 2 hydrogen atoms and 1 oxygen atom."
+        }
+    ],
+    "set2": [
+        {
+            "id": 4,
+            "q": "Explain Newton's first law of motion.",
+            "a": "An object at rest stays at rest, and an object in motion stays in motion unless acted upon by an external force."
+        },
+        {
+            "id": 5,
+            "q": "What is DNA?",
+            "a": "DNA (Deoxyribonucleic Acid) is a molecule that carries genetic instructions for life and reproduction in all living organisms."
+        },
+        {
+            "id": 6,
+            "q": "Define acceleration.",
+            "a": "Acceleration is the rate of change of velocity over time, measured in meters per second squared (m/s²)."
+        }
+    ],
+    "set3": [
+        {
+            "id": 7,
+            "q": "What is osmosis?",
+            "a": "Osmosis is the movement of water molecules across a semi-permeable membrane from an area of high water concentration to low water concentration."
+        },
+        {
+            "id": 8,
+            "q": "Explain the greenhouse effect.",
+            "a": "The greenhouse effect is the warming of Earth's atmosphere due to greenhouse gases like CO₂ trapping heat from the sun."
+        },
+        {
+            "id": 9,
+            "q": "What is the speed of light?",
+            "a": "The speed of light is approximately 3 × 10⁸ meters per second (299,792,458 m/s) in a vacuum."
+        }
+    ],
+    "set4": [
+        {
+            "id": 10,
+            "q": "Define electronegativity.",
+            "a": "Electronegativity is the tendency of an atom to attract electrons in a chemical bond, measured on the Pauling scale."
+        },
+        {
+            "id": 11,
+            "q": "What are enzymes?",
+            "a": "Enzymes are biological catalysts that speed up chemical reactions in living organisms without being consumed in the process."
+        },
+        {
+            "id": 12,
+            "q": "Explain the water cycle.",
+            "a": "The water cycle is the continuous movement of water on Earth through evaporation, condensation, precipitation, and collection."
+        }
+    ],
+    "set5": [
+        {
+            "id": 13,
+            "q": "What is an ecosystem?",
+            "a": "An ecosystem is a biological community of interacting organisms and their physical environment."
+        },
+        {
+            "id": 14,
+            "q": "Define photons.",
+            "a": "Photons are discrete units of electromagnetic radiation carrying energy proportional to their frequency."
+        },
+        {
+            "id": 15,
+            "q": "What is fermentation?",
+            "a": "Fermentation is an anaerobic metabolic process that breaks down glucose without oxygen, producing energy and byproducts like alcohol or lactic acid."
+        }
+    ],
+    "set6": [
+        {
+            "id": 16,
+            "q": "Explain the structure of an atom.",
+            "a": "An atom consists of a nucleus containing protons and neutrons, surrounded by electrons orbiting in electron shells."
+        },
+        {
+            "id": 17,
+            "q": "What is a covalent bond?",
+            "a": "A covalent bond is formed when two atoms share electrons to achieve a stable electron configuration."
+        },
+        {
+            "id": 18,
+            "q": "Define kinetic energy.",
+            "a": "Kinetic energy is the energy possessed by an object due to its motion, calculated as ½mv²."
+        }
+    ],
+    "set7": [
+        {
+            "id": 19,
+            "q": "What is the periodic table?",
+            "a": "The periodic table is an organized arrangement of all known elements based on their atomic number and chemical properties."
+        },
+        {
+            "id": 20,
+            "q": "Explain reproduction in cells.",
+            "a": "Cell reproduction occurs through mitosis (asexual) or meiosis (sexual), creating new cells for growth and repair."
+        }
+    ],
+    "set8": [
+        {
+            "id": 21,
+            "q": "What is a food chain?",
+            "a": "A food chain is a linear sequence showing how energy flows from one organism to another through feeding relationships."
+        }
+    ],
+    "set9": [
+        {
+            "id": 22,
+            "q": "Define homeostasis.",
+            "a": "Homeostasis is the maintenance of stable internal conditions within a living organism despite external environmental changes."
+        }
+    ],
+    "set10": [
+        {
+            "id": 1,
+            "q": "Which of the following is an advantage of cloud computing?",
+            "a": "Global scale"
+        },
+        {
+            "id": 2,
+            "q": "What should be done to preserve fresh and wet Gundruk?",
+            "a": "It should be dried maintaining the required percentage of moisture"
+        },
+        {
+            "id": 3,
+            "q": "Report of which commission has defined sustainable development clearly?",
+            "a": "Brundtland"
+        },
+        {
+            "id": 4,
+            "q": "Seeds of red silk cotton trees, Aak trees etc. which are dispersed through wind have either air sacs or wing-like structures.How do these structures help them to be dispersed?",
+            "a": "These structures decrease the density of seeds and help them float in the air while dispersing"
+        },
+        {
+            "id": 5,
+            "q": "Which one of the following is not affected by friction?",
+            "a": "velocity ratio"
+        },
+        {
+            "id": 6,
+            "q": "What is the intensity of sound having a higher amplitude?",
+            "a": "more"
+        },
+        {
+            "id": 7,
+            "q": "In which Era has the given organism evolved?",
+            "a": "Palaeozoic"
+        },
+        {
+            "id": 8,
+            "q": "Which of the following elements has zero valency?",
+            "a": "Neon"
+        },
+        {
+            "id": 9,
+            "q": "Which of the following is a property of an acid?",
+            "a": "Sour"
+        },
+        {
+            "id": 10,
+            "q": "Which of the following sentences is true?",
+            "a": "An alloy is harder than the metal it is made of"
+        },
+        {
+            "id": 11,
+            "q": "What should we pay attention to while doing research?",
+            "a": "We should pay attention to accuracy, reliability of sources, proper methodology, and ethical considerations while doing research."
+        },
+        {
+            "id": 12,
+            "q": "What is a microorganism? Give an example",
+            "a": "A microorganism is a living organism that is too small to be seen with the naked eye. Example: Bacteria."
+        },
+        {
+            "id": 13,
+            "q": "What could be the reason for using a convex mirror in street lamps",
+            "a": "Convex mirrors are used in street lamps because they provide a wider field of view and distribute light over a larger area."
+        },
+        {
+            "id": 14,
+            "q": "Write any one application of convection in daily life.",
+            "a": "Ventilators (or exhaust fans) are placed near the ceiling because warm air rises up due to convection and escapes through them, allowing fresh, cool air to enter from below."
+        },
+        {
+            "id": 15,
+            "q": "What is an atom?",
+            "a": " An atom is the smallest unit of matter that retains the chemical properties of an element."
+        },
+        {
+            "id": 16,
+            "q": "Classification of elements is necessary.Why?",
+            "a": "Classification of elements is necessary to study their properties systematically and understand relationships between different elements."
+        },
+        {
+            "id": 17,
+            "q": "List out the two reasons for acid rain?",
+            "a": "Two reasons for acid rain:(i)Emission of sulfur dioxide from industries (ii) Release of nitrogen oxides from vehicle exhausts"
+        },
+        {
+            "id": 18,
+            "q": "What is an alloy?",
+            "a": "An alloy is a mixture of two or more metals, or a metal with a non-metal, created to improve properties."
+        },
+        {
+            "id": 19,
+            "q": "Write any two differences between search engines and websites.",
+            "a": "Search Engine:(i)Search engines index and search content across multiple websites. (ii)Search engines use algorithms to rank results. Websites: (i)websites contain specific information. (ii)Websites display static or dynamic content."
+        },
+        {
+            "id": 20,
+            "q": "Write any two uses of artificial intelligence.",
+            "a": "(i)It is used for medical diagnosis and treatment recommendations. (ii) It is used for voice assistants like Siri and Alexa for daily tasks."
+        },
+        {
+            "id": 21,
+            "q": "Write any two things that cannot be done while working in the laboratory.",
+            "a": "(i) Eating or drinking inside the laboratory.(ii)Working alone without supervision on dangerous experiments."
+        },
+        {
+            "id": 22,
+            "q": "If a bus covers 4.2 km of distance in 7 minutes, then calculate its average velocity.",
+            "a": "Formula: Average velocity = Distance/Time, Distance= 4.2km=4200m and 7 min = 420sec."
+        },
+        {
+            "id": 23,
+            "q": "Write any two differences between input work and output work.",
+            "a": "Input Work:(i)Input work is the work done on a machine.(ii)Input work is always greater than output work. Output Work:(i)Output work is the work done by the machine.(ii)Output work is less than input work."
+        },
+        {
+            "id": 24,
+            "q": "Write down the factors on which the image formed by the concave mirror depends.",
+            "a": "The factors on which the image formed by a concave mirror depends are: (i) Position of the object relative to the mirror, (ii) Distance of the object from the mirror, and (iii) Size of the object."
+        },
+        {
+            "id": 25,
+            "q": "Sodium and chlorine belong to different groups but they have valency 1. Why?",
+            "a": "Sodium has electronic configuration 2,8,1 (valency 1) and chlorine has 2,8,7 (valency 1). They belong to different groups but both have valency 1 because sodium loses 1 electron while chlorine gains 1 electron to achieve stability."
+        },
+        {
+            "id": 26,
+            "q": "Write any two differences between temporary hardness of water and permanent hardness of the water.",
+            "a": "Temporay hardness of water:(i)Temporary hardness is caused by dissolved bicarbonate minerals.(ii)It can be removed by boiling the water. Permanent hardness of water:(i)Permanent hardness is caused by dissolved sulfate or chloride minerals.(ii)It cannot be removed by boiling the water."
+        },
+        {
+            "id": 27,
+            "q": "Study the given figure [Virus] and answer the following questions:\n\n(i) What are shown in the figure? \n(ii) Name a disease caused by it and two preventive measures for the disease.",
+            "a": "(i)The figure shows the structure of a virus with outer protein coat (capsid) and Inner core of genetic material (DNA or RNA).\n(ii)A disease caused by viruses is Influenza. Two preventive measures are: (a) Vaccination, (b) Maintaining good hygiene practices like handwashing."
+        },
+        {
+            "id": 28,
+            "q": "Explain the germination process of seeds with a suitable diagram",
+            "a": "Germination is the process by which a seed develops into a new plant. It begins with water absorption, which activates enzymes that break down stored food in the seed. The radicle (embryonic root) emerges first, followed by the shoot (plumule). The seedling then grows towards light and continues to develop leaves and roots."
+        },
+        {
+            "id": 29,
+            "q": "Describe an experiment to prove the atmosphere exerts pressure.",
+            "a": "Materials needed: Glass, water, cardboard.\n\nProcedure: \n1. Fill a glass completely with water.\n2. Hold the cardboard in place and quickly invert the glass.\n4. Slowly remove your hand from the cardboard while keeping the glass inverted.\n\nObservation: The cardboard stays in place and water doesn't fall.\n\nConclusion: Atmospheric pressure acting upward on the cardboard is greater than the pressure of water pushing down, proving that atmospheric pressure exists."
+        },
+        {
+            "id": 30,
+            "q": "Study the given figure [Dinosaurs] and answer the following questions:\n\n(i) In which era did these animals evolve and extinct? \n(ii) What are the reasons for their extinction? Write any two points.\n (iii) If these animals were still roaming on the earth, what impact, in your opinion would be occurred in biological balance?",
+            "a": "(i) These animals evolved in the Mesozoic Era and became extinct at the end of this era.\n(ii) Two reasons for their extinction are: (a) A massive asteroid impact that caused environmental changes, (b) Volcanic eruptions leading to climate change.\n(iii) If these animals were still roaming on the earth, they would have significantly disrupted the existing biological balance by competing with other species for resources and altering ecosystems. This could have led to the extinction of many other species and a change in biodiversity."
+        }
+       
+    ]
+}
